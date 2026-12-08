@@ -377,14 +377,30 @@ body {
 }
 
 .modal {
-  background-color: #fff;
-  width: 320px;
-  padding: 30px;
-  border-radius: 8px;
-  box-sizing: border-box;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-  position: relative;
-  margin: 0 auto;
+    background-color: #fff;
+    width: 304px;
+    min-height: 394px;
+    padding: 30px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: relative; 
+    display: flex;
+    margin: 0 auto; 
+    flex-direction: column; 
+} 
+
+.modal__close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+    padding: 0;
+    line-height: 1;
 }
 
 .modal__title {
@@ -393,6 +409,7 @@ body {
   color: #333;
   text-align: center;
   margin-bottom: 24px;
+  flex-shrink: 0;
 }
 
 .modal__field {
@@ -427,18 +444,26 @@ body {
   color: #333;
 }
 
+.modal form {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+} 
+
 .modal__submit {
-  background-color: #e52;
-  color: #fff;
-  border: none;
-  padding: 10px 24px;
-  border-radius: 4px;
-  font-family: "rubik-medium", sans-serif;
-  font-size: 16px;
-  cursor: pointer;
-  display: block;
-  margin: 0 auto;
-}
+    background-color: #e52;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-family: 'rubik-medium', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: auto;
+    align-self: center;
+    margin-bottom: 0; 
+
+} 
 
 @media (max-width: 480px) {
   .container {
